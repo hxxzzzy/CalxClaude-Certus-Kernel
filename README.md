@@ -4,7 +4,20 @@ Linux **4.9.337** (latest 4.9 stable) for the Redmi 6 family (MT6762/MT6765, Pow
 built to run on the **existing ALPS vendor partition** (the same vendor used by the
 4.9.190-4.9.200 kernels), so WiFi, Bluetooth, GPS, FM, audio and modem keep working.
 
-> 🔒 **No overclock. No overvolt.** Stock CPU/GPU frequencies and voltages are kept.
+> 🔒 **This release has no overclock and no overvolt.** Stock CPU/GPU frequencies and voltages are kept.
+> ⚡ **Overclock: coming soon**, as a separate build.
+
+## 🧬 Base & upstream
+| | |
+|---|---|
+| **Upstream** | kernel.org `linux-4.9.y` stable, **4.9.337** |
+| **Base tree** | Xiaomi MT6765 open-source kernel (cereus), ALPS/MediaTek vendor drivers |
+| **Kernel branch** | **4.9 LTS** |
+| **Support status** | ⛔ **EOL**: 4.9.337 is the final release of the 4.9 series (upstream ended support in January 2023), so it gets no more upstream security fixes |
+| **Toolchain** | Proton Clang 13 |
+| **Defconfig** | `certus_defconfig` |
+
+> ℹ️ 4.9 is the newest kernel the ALPS vendor blobs of this phone can run, so it is as far as this device can go without replacing the vendor.
 
 ## 🎛️ Variants
 | Variant | For | Notes |
