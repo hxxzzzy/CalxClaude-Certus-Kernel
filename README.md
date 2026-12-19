@@ -59,7 +59,7 @@ built to run on the **existing ALPS vendor partition** (the same vendor used by 
 - Unlocked bootloader, TWRP
 
 ## 🚀 Install
-1. Download on Release Page(`quiet` or `debug`)
+1. Download the Kernel on Release Page (`quiet` or `debug`)
 2. Flash the Kernel zip in TWRP
 3. Wipe cache/dalvik, reboot
 
