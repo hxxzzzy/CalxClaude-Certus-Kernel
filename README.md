@@ -1,4 +1,6 @@
-# 🐧 CalxClaude Certus - Linux 4.9.337 kernel for Redmi 6 / 6A (cereus / cactus)
+# 🐧 Swiftz Kernel - certus (Linux 4.9.337)
+
+**Swiftz** is a kernel brand. This release is `Swiftz-certus` for the Redmi 6 (cereus / cactus).
 
 Linux **4.9.337** (latest 4.9 stable) for the Redmi 6 family (MT6762/MT6765, PowerVR GE8320),
 built to run on the **existing ALPS vendor partition** (the same vendor used by the
@@ -70,7 +72,7 @@ built to run on the **existing ALPS vendor partition** (the same vendor used by 
 - Only tested on one device; please report problems with `debug` + the pstore log
 
 ## 🙏 Credits
-- **Cal (hxxzzzy)** - project owner, testing, every boot log that made the fixes possible
+- **Cal (hxxzzzy)** - testing and every boot log that made the fixes possible
 - **Claude (Anthropic)** - log analysis, build patches, scripts
 - **Gemini** - early help getting the tree to compile
 - **ReSukiSU / BakaSU** - KernelSU integration
