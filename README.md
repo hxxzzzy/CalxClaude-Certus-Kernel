@@ -38,7 +38,7 @@ built to run on the **existing ALPS vendor partition** (the same vendor used by 
 - ram_console: fixed a `BUG()` crash on old ALPS bootloaders (LK)
 
 **🛡️ Stability**
-- Fixed a kernel panic when audio starts (opening Instagram / raising volume):
+- Fixed a kernel panic when audio starts (opening some apps / raising volume):
   upstream's new buffer clear in `snd_pcm_hw_params` used `DC ZVA` on device-mapped
   audio memory and caused an alignment fault. Now uses `memset_io`
   (the buffer is still cleared)
@@ -59,8 +59,8 @@ built to run on the **existing ALPS vendor partition** (the same vendor used by 
 - Unlocked bootloader, TWRP
 
 ## 🚀 Install
-1. Download the artifact (`quiet` or `debug`)
-2. Flash the AnyKernel3 zip in TWRP (it only flashes `boot`)
+1. Download on Release Page(`quiet` or `debug`)
+2. Flash the Kernel zip in TWRP
 3. Wipe cache/dalvik, reboot
 
 ## ⚠️ Known issues / not included
