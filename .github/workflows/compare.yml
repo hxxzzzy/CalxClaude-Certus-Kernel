@@ -1,14 +1,7 @@
-# =====================================================================
-# Credits
-#   Cal (hxxzzzy)  - project owner: kernel source, testing, flashing and
-#                    every boot/log report that made the fixes possible
-#   Claude         - diagnosis from the logs, build patches and scripts
-#   Gemini         - early help getting the tree to compile
-#   ReSukiSU / BakaSU - KernelSU integration
-#   kdrag0n        - Proton Clang toolchain
-# =====================================================================
-name: Build 4.9.337 (ALPS Vendor)
-run-name: Build 4.9.337 (${{ inputs.variant }})
+# Swiftz Kernel - certus (Redmi 6)
+# Credits: Cal (hxxzzzy), Claude, Gemini, ReSukiSU/BakaSU, kdrag0n
+name: Build Swiftz Kernel (certus, 4.9.337)
+run-name: Swiftz certus 4.9.337 (${{ inputs.variant }})
 on:
   workflow_dispatch:
     inputs:
@@ -170,8 +163,8 @@ jobs:
           CONFIG_KSU_MANUAL_HOOK=y
           CONFIG_KALLSYMS=y
           CONFIG_KALLSYMS_ALL=y
-          CONFIG_LOCALVERSION="-CalxClaude-Certus-BakaSU"
-          CONFIG_KSU_FULL_NAME_FORMAT="CalxClaude-BakaSU-%KSU_VERSION%-%COMMIT_SHA%"
+          CONFIG_LOCALVERSION="-Swiftz-certus"
+          CONFIG_KSU_FULL_NAME_FORMAT="Swiftz-%KSU_VERSION%-%COMMIT_SHA%"
           EOF
 
       - name: Layout fix for old vendor modules (no TIMER_STATS/MEMCG, PSI kept for lmkd)
@@ -240,7 +233,7 @@ jobs:
       - name: Upload Compiled Kernel
         uses: actions/upload-artifact@v4
         with:
-          name: certus-4.9.337-${{ inputs.variant }}
+          name: swiftz-certus-4.9.337-${{ inputs.variant }}
           path: release/*
 
 
